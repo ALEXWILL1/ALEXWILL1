@@ -86,22 +86,6 @@ Full-Stack Web · Android (Kotlin/Java) · Python & Data Engineering · TypeScri
 
 🤖 Artificial Intelligence · 🔐 Cybersecurity & Cryptography · ☁️ Backend Development · 🧩 Algorithms & Optimization
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ALEXWILL1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALEXWILL1&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=ALEXWILL1&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
 
 ### 💻 Code. Learn. Build. Repeat.
 
